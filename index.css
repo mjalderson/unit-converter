@@ -1,3 +1,61 @@
 body {
     margin: 0;
+    background-color: #1F2937;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    min-width: 650px;
+    min-height: 800px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#header {
+    background-color: #6943FF;
+    padding: 10px 20px;
+    margin: 0px auto;
+}
+
+input {
+    /*display: block;*/
+    background-color: #6943FF;
+    border: 2px solid #977df4;
+    text-align: center;
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+    /*max-width: 600px;*/
+    width: fit-content;
+    margin: opx auto;
+    border-radius: 5px;
+   
+
+}
+
+button {
+    display: block;
+    background-color: white;
+    color: #222222;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+    margin: 25px auto;
+    width: 130px;
+}
+
+.conversion-section {
+    background-color: #273549;
+    margin: 30px 30px 25px 30px;
+    padding: 10px;
+}
+
+.conversion-section h2 {
+    color: #D4C8FF;
+}
+#top-panel {
+    margin: 40px 30px 25px 30px;
 }
